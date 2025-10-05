@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/AstroGen/static/css/main.6bb60343.css",
+    "main.js": "/AstroGen/static/js/main.98568dd3.js",
+    "index.html": "/AstroGen/index.html",
+    "main.6bb60343.css.map": "/AstroGen/static/css/main.6bb60343.css.map",
+    "main.98568dd3.js.map": "/AstroGen/static/js/main.98568dd3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6bb60343.css",
+    "static/js/main.98568dd3.js"
+  ]
+}
